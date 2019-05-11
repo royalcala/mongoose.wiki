@@ -5,6 +5,7 @@ Mongoose is a single pattern, that means  when you use the first require('mongoo
 if you want more  connection instances databases, you need:
 # 1.-
 https://stackoverflow.com/questions/32906467/mongoose-multiple-connections
+
 var mongoose = require('mongoose')
 var conn = mongoose.createConnection('mongodb://localhost/db1');
 var conn2 = mongoose.createConnection('mongodb://localhost/db2');
