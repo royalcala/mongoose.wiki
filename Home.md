@@ -4,6 +4,7 @@ Mongoose is a single pattern, that means  when you use the first require('mongoo
 
 if you want more  connection instances databases, you need:
 # 1.-
+https://stackoverflow.com/questions/32906467/mongoose-multiple-connections
 var mongoose = require('mongoose')
 var conn = mongoose.createConnection('mongodb://localhost/db1');
 var conn2 = mongoose.createConnection('mongodb://localhost/db2');
@@ -18,7 +19,9 @@ model2.find({}, function() {
 });
 # 2.-
 ***
->One thing you can do is, you might have subfolders for each projects. So, install mongoose in that subfolders and require() mongoose from own folders in each sub applications. Not from the project root or from global. So one sub project, one mongoose installation and one mongoose instance.
+https://stackoverflow.com/questions/19474712/mongoose-and-multiple-database-in-single-node-js-project
+
+One thing you can do is, you might have subfolders for each projects. So, install mongoose in that subfolders and require() mongoose from own folders in each sub applications. Not from the project root or from global. So one sub project, one mongoose installation and one mongoose instance.
 
 -app_root/
 --foo_app/
